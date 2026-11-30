@@ -9,7 +9,7 @@
 - [Claude Code](https://claude.com/claude-code)
 - Python 3.11 или новее
 - [Obsidian](https://obsidian.md) — по желанию, для просмотра вики
-- macOS или Linux. На Windows запись в вики работает только через WSL.
+- macOS или Linux. На Windows проект работает только через WSL — сначала пройдите [инструкцию для Windows](docs/windows.md).
 
 ## Быстрый старт
 
