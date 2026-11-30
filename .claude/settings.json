@@ -1,0 +1,19 @@
+{
+  "extraKnownMarketplaces": {
+    "agricidaniel-claude-obsidian": {
+      "source": {
+        "source": "github",
+        "repo": "AgriciDaniel/claude-obsidian"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "claude-obsidian@agricidaniel-claude-obsidian": true
+  },
+  "permissions": {
+    "deny": [
+      "Edit(/.raw/**)",
+      "Edit(/.vault-meta/**)"
+    ]
+  }
+}

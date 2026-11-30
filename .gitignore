@@ -1,0 +1,28 @@
+# Vault-local runtime and recovery state may contain note text or source URLs.
+.vault-meta/
+
+# Local MCP launch configuration may contain commands or credentials. Share a
+# reviewed `.mcp.example.json` instead of committing the live file.
+.mcp.json
+
+# Obsidian and operating-system session state.
+.obsidian/workspace*.json
+.trash/
+.DS_Store
+Thumbs.db
+
+# Личные настройки Claude Code и секреты.
+.claude/settings.local.json
+.env
+.env.*
+*.local.md
+
+# Окружения и кэши кода в lab/.
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.ipynb_checkpoints/
+
+# Тяжёлые данные: храните вне git или подключите Git LFS.
+lab/data/
