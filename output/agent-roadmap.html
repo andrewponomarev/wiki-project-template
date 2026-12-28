@@ -1,0 +1,178 @@
+<div id="ag-path-2730" lang="ru">
+<style>
+#ag-path-2730{
+ --lab:var(--viz-series-1);--solo:var(--viz-series-2);--joint:var(--viz-series-3);
+ --sub:color-mix(in srgb,var(--foreground) 76%,var(--background));
+ --rule:color-mix(in srgb,var(--foreground) 13%,var(--background));
+ container:agmap / inline-size;line-height:1.36;padding:4px 0;
+}
+#ag-path-2730 .ag-title{margin:0 78px 13px 0;font-size:1.38em;font-weight:600;letter-spacing:-.035em;text-wrap:balance}
+#ag-path-2730 .ag-lab{--route:var(--lab);text-align:right}
+#ag-path-2730 .ag-solo{--route:var(--solo)}
+#ag-path-2730 .ag-joint{--route:var(--joint)}
+#ag-path-2730 .ag-map{--spine:clamp(178px,32cqw,244px);--station:38px;--gutter:12px;margin:16px 0 0}
+#ag-path-2730 .ag-row{display:grid;grid-template-columns:minmax(0,1fr) var(--spine) minmax(0,1fr);column-gap:var(--gutter);align-items:center}
+#ag-path-2730 .ag-top{padding:6px 0 15px;border-bottom:1px solid var(--rule)}
+#ag-path-2730 .ag-track{color:color-mix(in srgb,var(--route) 61%,var(--foreground));font-size:1.16em;line-height:1.2;font-weight:600;letter-spacing:-.025em}
+#ag-path-2730 .ag-unit{display:block;color:var(--sub);font-size:.87em;margin-bottom:4px}
+#ag-path-2730 .ag-mid{font-size:.88em;color:var(--sub);text-align:center}
+#ag-path-2730 .ag-stop{min-height:116px;position:relative}
+#ag-path-2730 .ag-stop+.ag-stop:before{content:"";position:absolute;top:0;height:1px;width:100%;background:linear-gradient(90deg,var(--rule),var(--rule) 22%,transparent 34%,transparent 66%,var(--rule) 78%)}
+#ag-path-2730 .ag-copy{padding:15px 0;min-width:0;text-wrap:pretty;hyphens:auto;overflow-wrap:anywhere}
+#ag-path-2730 .ag-step{display:block;font-size:1.06em;letter-spacing:-.014em;font-weight:600;margin:0 0 4px;line-height:1.25}
+#ag-path-2730 .ag-result{color:var(--sub);font-size:.96em}
+#ag-path-2730 .ag-spine{position:relative;align-self:stretch;display:flex;align-items:center;justify-content:center}
+#ag-path-2730 .ag-rail{position:absolute;top:0;bottom:0;width:50%;display:flex;align-items:center}
+#ag-path-2730 .ag-rail.ag-lab{left:0}
+#ag-path-2730 .ag-rail.ag-solo{right:0;transform:scaleX(-1)}
+#ag-path-2730 .ag-wire{position:absolute;top:0;left:calc(var(--station) / 2);width:calc(100% - var(--station) / 2);height:100%;overflow:visible;fill:none;stroke:var(--route);stroke-width:2.5;stroke-linecap:round}
+#ag-path-2730 .ag-wire path{vector-effect:non-scaling-stroke}
+#ag-path-2730 .ag-port{width:var(--station);height:var(--station);box-sizing:border-box;position:relative;background:var(--background);display:grid;place-items:center;border-radius:50%;color:color-mix(in srgb,var(--route) 72%,var(--foreground));border:2px solid var(--route)}
+#ag-path-2730 .ag-port:before{content:"";position:absolute;inset:0;border-radius:inherit;background:color-mix(in srgb,var(--route) 11%,transparent)}
+#ag-path-2730 .ag-solo .ag-port{border-radius:30%;transform:scaleX(-1)}
+#ag-path-2730 .ag-symbol{width:58%;height:58%;fill:none;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.75}
+#ag-path-2730 .ag-time{z-index:1;position:relative;text-align:center;max-width:calc(100% - 2 * var(--station) - 8px);line-height:1.15;hyphens:auto;overflow-wrap:anywhere}
+#ag-path-2730 .ag-date{display:block;font-size:clamp(21px,4cqw,30px);font-weight:600;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+#ag-path-2730 .ag-method{display:block;font-size:.88em;color:var(--sub);margin:5px auto 0;text-wrap:balance;line-height:1.24;background:var(--background)}
+#ag-path-2730 .ag-footer{display:flex;flex-wrap:wrap;gap:5px 15px;justify-content:space-between;border-top:1px solid var(--rule);padding:12px 0 2px;color:var(--sub);font-size:.87em}
+#ag-path-2730 .ag-key{display:inline-flex;align-items:center;gap:7px}
+#ag-path-2730 .ag-key:before{content:"";height:0;width:22px;border-top:2px solid var(--sub)}
+#ag-path-2730 .ag-key+.ag-key:before{border-top-style:dashed}
+#ag-path-2730 .ag-catalog{margin-top:15px}
+#ag-path-2730 .ag-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px;border-top:1px solid var(--rule);padding:10px 0 14px;align-items:start}
+#ag-path-2730 .ag-year{font-size:1.2em;letter-spacing:-.03em;font-weight:600;grid-column:1/-1}
+#ag-path-2730 .ag-entry{display:flex;gap:8px;text-align:left;margin:5px 0;line-height:1.3;font-size:.94em}
+#ag-path-2730 .ag-entry b{font:500 .91em/1.5 ui-monospace,monospace;color:color-mix(in srgb,var(--route) 60%,var(--foreground))}
+#ag-path-2730 .ag-list .ag-joint{grid-column:1/-1}
+#ag-path-2730 .ag-cathead{display:flex;flex-wrap:wrap;gap:6px 20px;margin-bottom:12px}
+#ag-path-2730 .ag-cathead span{display:flex;align-items:center;gap:7px;font-size:.94em}
+#ag-path-2730 .ag-cathead span:before{content:"";width:10px;height:10px;background:var(--route);border-radius:2px}
+#ag-path-2730 .ag-cathead .ag-lab:before{border-radius:50%}
+#ag-path-2730 .ag-cathead .ag-joint:before{transform:rotate(45deg)}
+#ag-path-2730 .ag-category{font-size:.86em;font-weight:500;color:color-mix(in srgb,var(--route) 55%,var(--foreground))}
+@container agmap (max-width:615px){
+ #ag-path-2730 .ag-map{--station:30px;--spine:160px;--gutter:7px}
+ #ag-path-2730 .ag-step{font-size:1em}
+ #ag-path-2730 .ag-result{font-size:.91em}
+ #ag-path-2730 .ag-method{font-size:.83em}
+ #ag-path-2730 .ag-track{font-size:1.05em}
+}
+@container agmap (max-width:510px){
+ #ag-path-2730 .ag-title{font-size:1.23em;margin-right:38px}
+ #ag-path-2730 .ag-map{--station:29px;--gutter:15px}
+ #ag-path-2730 .ag-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #ag-path-2730 .ag-top{border:0;padding:1px 0 4px}
+ #ag-path-2730 .ag-top .ag-mid{display:none}
+ #ag-path-2730 .ag-lab{text-align:left}
+ #ag-path-2730 .ag-spine{grid-column:1/-1;grid-row:1;min-height:46px;padding:6px 0}
+ #ag-path-2730 .ag-time{display:flex;align-items:center;justify-content:center;gap:8px;max-width:72%;background:var(--background);padding:0 8px;box-sizing:border-box}
+ #ag-path-2730 .ag-method{margin:0;text-align:left;max-width:125px}
+ #ag-path-2730 .ag-date{font-size:1.31em}
+ #ag-path-2730 .ag-wire{display:none}
+ #ag-path-2730 .ag-rail:before{content:"";position:absolute;top:50%;left:1px;width:100%;border-top:2px solid var(--route)}
+ #ag-path-2730 .ag-later .ag-rail:before{border-top-style:dashed}
+ #ag-path-2730 .ag-stop+.ag-stop:before{display:none}
+ #ag-path-2730 .ag-copy{align-self:start;padding:2px 0 12px}
+ #ag-path-2730 .ag-unit{font-size:.82em}
+ #ag-path-2730 .ag-track{font-size:1.01em;overflow-wrap:anywhere;hyphens:auto}
+ #ag-path-2730 .ag-list{grid-template-columns:1fr;gap:6px}
+}
+</style>
+<h2 class="ag-title">Агентные системы · 2027–2030</h2>
+<div class="viz-row" role="group" aria-label="Масштаб плана">
+ <button class="btn" type="button" data-view="years" aria-pressed="true">По годам</button>
+ <button class="btn" type="button" data-view="quarters" aria-pressed="false">2027 по кварталам</button>
+ <button class="btn" type="button" data-view="ideas" aria-pressed="false">24 идеи</button>
+</div>
+<div id="ag-route-view" aria-live="polite" aria-atomic="true"></div>
+<script>
+(()=>{
+const root=document.getElementById('ag-path-2730');
+const panel=root.querySelector('#ag-route-view');
+const controls=Array.from(root.querySelectorAll('[data-view]'));
+const years=[
+ ['2027','Проверка гипотез','code','Один сервис','Довести изменение до стенда и проверить пользу независимого ревью.','shop','Первый продукт','От проверки платного спроса до сервиса и повторной продажи.'],
+ ['2028','Перенос опыта','flask','Поиск конфигурации','P19 предлагает роли и проверки. P02 оценивает, окупился ли поиск на новом проекте.','layers','Второй запуск','Сравнить расходы и часы владельца при запуске с накопленным опытом и с нуля.'],
+ ['2029','Приоритеты','split','Несколько проектов','Распределять работу между проектами. Проверять, где возникают задержки.','pie','Портфель продуктов','Делить бюджет между запусками и поддержкой оплаченных заказов.'],
+ ['2030','Пределы автономии','shield','Управление продуктом','Делегировать выбор изменений в рамках метрики и бюджета. Право остановки у владельца.','loop','Автономная студия','Выбирать ниши, выпускать и закрывать продукты с учётом затрат и времени владельца.']
+];
+const quarters=[
+ ['I кв.','Критерий успеха','target','Пилот P05','Один агент меняет код. Инженер воспроизводит проверку. Кандидат для пилота — pexp.','shop','За что заплатят?','Сравнить идеи человека и агента. Проверить готовность клиента платить до разработки.'],
+ ['II кв.','Проверка результата','team','Ревью и выпуск','Сравнить отдельного ревьюера и самопроверку. Показать выпуск и откат на стенде.','code','Первая версия','Автоматизировать один результат для покупателя. Связать заказ с версией сервиса.'],
+ ['III кв.','Эксперимент','flask','Авторесерчер P02','Проверить новый порядок ревью на скрытых задачах. Подключить P19 при наличии бюджета.','shop','Повторная продажа','Проверить один канал продвижения, продажи и поддержку. Отследить вторую оплату.'],
+ ['IV кв.','Границы делегирования','switch','Передача после сбоя','Продолжить задачу на втором компоненте без повторного запуска. Согласовать полномочия.','pie','Решение о продукте','Учесть расходы и ручной труд. Развивать, менять или закрыть сервис?']
+];
+const symbols={
+ flask:'M9 3h6M10 3v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M7 15q3-2 5 0t5 0M11 18h.1',
+ shop:'M4 11v10h16V11M3 8l2-5h14l2 5q0 6-6 2-3 4-6 0-6 4-6-2ZM9 21v-6h6v6',
+ team:'M14 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM2 20v-1q0-5 8-5t8 5v1M17 4q6 4 0 8M19 15q3 1 3 5',
+ layers:'M2 7l10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5',
+ split:'M4 19h3c7 0 4-14 11-14h3m-4-3 4 3-4 3M4 5h3q2 0 3 3m4 8q1 3 4 3h3m-4-3 4 3-4 3',
+ pie:'M10 3a9 9 0 1 0 11 11H10ZM14 2v8h8a9 9 0 0 0-8-8Z',
+ shield:'M12 2l8 3v7q0 6-8 10-8-4-8-10V5ZM8 12l3 3 5-6',
+ loop:'M4 10a8 8 0 0 1 15-3l2 3m0-6v6h-6M20 14a8 8 0 0 1-15 3l-2-3m0 6v-6h6',
+ plug:'M8 3v5m8-5v5M4 8h16M6 8v4a6 6 0 0 0 12 0V8M12 18v4',
+ code:'M7 6l-5 6 5 6m10-12 5 6-5 6M14 3l-4 18',
+ switch:'M3 7h18l-4-4m4 14H3l4 4',
+ target:'M21 12a9 9 0 1 1-9-9M17 12a5 5 0 1 1-5-5M12 12l8-8m-2-2v4h4'
+};
+const catalog=[
+ [[5,'Software Factory · основной проект'],[1,'Освоение новых сервисов'],[2,'Авторесерчер · эксперименты фабрики'],[19,'Конструктор агентов · при готовой оценке'],[3,'Цифровой сотрудник · резерв']],
+ [[24,'Студия IT-продуктов · основная'],[8,'Личный агент для возвращения к цели'],[14,'Редактор интерактивного кино'],[15,'Тренажёр слуха']],
+ [[4,'Распределённая редакция со сменой исполнителей']],
+ [[11,'Передача профессии от эксперта преемнику'],[12,'Диспетчер для восстановления сорванного выезда']],
+ [[13,'Агенты для переговоров и исполнения договорённостей'],[16,'Асинхронная музыкальная студия']],
+ [[21,'Коллективное принятие решений']],
+ [[7,'Атлас исключений для сети организаций'],[20,'Самоуправляемая организация агентов'],[22,'Цифровой двойник процессов']],
+ [[17,'Издательство редких книг'],[18,'Театральный дублёр и организация репетиций']],
+ [[9,'Биржа совместных исследований']],
+ [[6,'Компания, меняющая собственный продукт'],[10,'Сеть совместного производства']],
+ [],
+ [[23,'Экономика агентов и исполнение обязательств']]
+];
+function roster(){
+ const groups=['ag-lab','ag-solo','ag-joint'],names=['Работа','Личное','Обе линии'];
+ const keys=names.map((name,i)=>'<span class="'+groups[i]+'">'+name+' · '+catalog.reduce((n,g,k)=>n+(k%3===i?g.length:0),0)+'</span>').join('');
+ return '<div class="ag-catalog"><div class="ag-cathead">'+keys+'</div>'+years.map(([year],i)=>
+ '<section class="ag-list"><h3 class="ag-year">'+year+' <span class="text-small">· к рассмотрению</span></h3>'+
+ names.map((name,j)=>{
+ const group=catalog[i*3+j];
+ return '<div class="'+groups[j]+'" style="text-align:left"><div class="ag-category">'+name+'</div>'+
+ (group.length?group.map(([id,title])=>'<div class="ag-entry"><b>P'+String(id).padStart(2,'0')+'</b><span>'+title+'</span></div>').join(''):'<div class="ag-entry">Продолжение студии P24</div>')+'</div>';
+ }).join('')+'</section>').join('')+'</div>';
+}
+function rail(side,icon,i,annual){
+ const upper=i>0?'M87 0 C87 12 0 6 0 50':'';
+ const lower=i<3?'M0 50 C0 94 87 88 87 100':'';
+ const dash=annual?' stroke-dasharray="4 5"':'';
+ return '<div aria-hidden="true" class="ag-rail ag-'+side+'"><svg class="ag-wire" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="'+upper+'"'+dash+'/><path d="'+lower+'"'+dash+'/></svg><span class="ag-port"><svg class="ag-symbol" viewBox="0 0 24 24"><path d="'+symbols[icon]+'"/></svg></span></div>';
+}
+function copy(side,label,text){
+ return '<div class="ag-copy ag-'+side+'"><span class="sr-only">'+(side==='lab'?'Работа. ':'Личное. ')+'</span><strong class="ag-step">'+label+'</strong><span class="ag-result">'+text+'</span></div>';
+}
+function route(annual){
+ const header='<div class="ag-row ag-top"><div class="ag-lab"><span class="ag-unit">Работа · P05</span><div class="ag-track">Software Factory</div></div><div class="ag-mid">Общие методы</div><div class="ag-solo"><span class="ag-unit">Личное · P24</span><div class="ag-track">Студия IT-продуктов</div></div></div>';
+ const rows=(annual?years:quarters).map(([date,method,a,t,u,b,v,w],i)=>
+ '<section class="ag-row ag-stop '+(annual&&i?'ag-later':'')+'" aria-label="'+date+'">'+copy('lab',t,u)+
+ '<div class="ag-spine">'+rail('lab',a,i,annual)+rail('solo',b,i,annual)+'<div class="ag-time"><span class="ag-date">'+date+'</span><span class="ag-method">'+method+'</span></div></div>'+copy('solo',v,w)+'</section>').join('');
+ return '<div class="ag-map">'+header+rows+'<div class="ag-footer">'+(annual?'<span class="ag-key">2027 · план проверок</span><span class="ag-key">2028–2030 · при успехе предыдущих этапов</span>':'<span>P03 в резерве до появления отдельного заказчика</span>')+'<span>Данные и бюджеты раздельны</span></div></div>';
+}
+function show(view){
+ const key=controls.some(el=>el.dataset.view===view)?view:'years';
+ controls.forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.view===key)));
+ panel.innerHTML=key==='ideas'?roster():route(key==='years');
+}
+function restore(state){show(state?.privateContent?.view)}
+controls.forEach(el=>el.addEventListener('click',()=>{
+ const view=el.dataset.view;
+ show(view);
+ window.openai?.setWidgetState?.({modelContent:{roadmap:el.textContent},privateContent:{view}})?.catch(()=>{});
+}));
+window.addEventListener('openai:set_globals',event=>{
+ const globals=event.detail?.globals;
+ if(globals && 'widgetState' in globals)restore(globals.widgetState);
+});
+restore(window.openai?.widgetState);
+})();
+</script>
+</div>
